@@ -1,69 +1,112 @@
-Gronk Privacy Policy
-Last updated: December 9, 2026
+Last updated: December 11, 2026
 
-This Privacy Policy explains what information Gronk, the virtual reality game for Meta Quest (“the game”), collects, how it is used and shared, how long it is kept, and how you can ask for it to be deleted. Gronk is made by an independent developer (“we”, “us”).
+This Privacy Policy explains what information Gronk, the virtual reality game for Meta Quest ("the game"), collects, how it is used and shared, how long it is kept, and how you can ask for it to be deleted. Gronk is made by an independent developer ("we", "us").
 
 In short
-Gronk never asks for your name, email address, age, location, contacts or payment details.
+Gronk never asks for your real name, email address, age, location, contacts or payment details. The only name it uses is the player name you choose in the game.
+
 Gronk has no ads, no analytics and no tracking, and we never sell your information.
-Online play runs on Unity’s services: anonymous sign-in, game servers and voice chat.
-Your voice is sent live to other players in your game. Gronk does not record it.
+
+Online play runs on Unity's services: anonymous sign-in, lobbies, connection servers, voice chat and storage for player reports.
+
+Your voice is sent live to the other players in your lobby. Gronk does not record it.
+
+Other players in your lobby see your player name. In each gamemode lobby you can mute or report any of the other players, and they can mute or report you.
+
 You can ask us to delete your data at any time, for free.
-1. Information the game collects
+
+Information the game collects
 Anonymous player ID
-When the game starts, it signs in anonymously with Unity Authentication. This creates a random player ID and a sign-in token that is stored on your headset. The player ID is not linked to your name, your Meta account or your email address.
+When the game starts, it signs in anonymously with Unity Authentication. This creates a random player ID and a sign-in token that are stored on your headset. Unity's services also keep a random installation ID for the game on your headset and send it to Unity when the game signs in. The player ID is not linked to your real name, your Meta account or your email address. The games of the other players in your lobby receive your player ID too: their game uses it to match your voice to your character and to know who to mute or report.
+
+Your player name
+You can type a player name on the lobby computer: up to 12 letters, numbers and spaces. Until you do, the game calls you CHIMP and four random numbers. Your name is saved on your headset and shown to everyone in your lobby: on name tags on your character's arms, on the lobby's player board and on the lobby screen that shows the hunt. If another player reports you, your name is part of the report. Please don't use your real name or anything else that could identify you.
 
 Online play
-When you host or join a game, Unity Multiplayer Services and Unity Relay connect the players. To do that, they process your IP address, your anonymous player ID, the game session you are in and its join code. During a game, the other players receive what they need to see you play: the movement of your avatar’s head and hands, whether you play as Gronk or as a chimp, your chimp’s colour, and in-game events such as grabs, hits and the round’s results.
+Each lobby is hosted by one player's game, and Unity Multiplayer Services and Unity Relay connect the players through Unity's servers. To do that, they process your IP address, your anonymous player ID, the lobby you are in, its gamemode and its join code if you typed one. To find the nearest servers, the game measures your connection to Unity's server regions, and the region it picks is stored with any lobby you start. While you are in an online lobby, the other players' games receive what they need to show you and run the round: your anonymous player ID, your player name, your chimp colour, whether you play as a chimp or a monster, the movement of your head, hands and fingers, and in-game events such as grabs, hits, kills, doors and flashlights.
 
 Voice chat
-If you allow microphone access, your voice is sent live through Unity Vivox to the other players in the same game, and players near you in the game can hear you. Gronk does not record or store voice. Vivox processes your voice only to deliver it, and Unity may keep technical records of voice sessions (such as your anonymous player ID and the voice channel) as described in Unity’s Privacy Policy.
+If you allow microphone access, your microphone is on whenever you are in an online lobby, and your voice is sent live through Unity Vivox to the other players in the same lobby. Their games play it from your character and fade it out with distance, so only players near you in the game can hear you. Their games also change its pitch (monsters sound deeper to chimps, chimps sound higher to monsters) and measure how loud it is to move your character's mouth. Gronk does not record or store voice, and Vivox is given your anonymous player ID, not your player name. Vivox processes your voice only to deliver it, and Unity may keep technical records of voice sessions (such as your anonymous player ID and the voice channel) as described in Unity's Privacy Policy: https://unity.com/legal/privacy-policy
+
+Player reports
+Each gamemode lobby has a player board with a REPORT button next to every other player. When you report a player, the game saves a short report to Unity Cloud Save, stored with your anonymous player ID. A report contains only the reported player's anonymous player ID, the player name they were using, the date and time, and an ID for the lobby you were both in. It contains no voice recording, picture or message. The game keeps the last 20 reports you filed. See "Muting and reporting players" below.
 
 Permissions
-Microphone: used only for voice chat. If you say no, you can still play, but other players won’t hear you.
+Microphone: used only for voice chat. If you say no, you can still play, but other players won't hear you.
+
 Bluetooth (nearby devices): used only so voice chat can work with Bluetooth headphones and headsets.
+
 Settings kept on your headset
-Your chimp colour and the round length you choose are saved on your headset only. Your chimp colour is shown to the other players in an online game.
+Your player name, chimp colour and turning settings, and the round length you choose when you host, are saved on your headset. Your player name and chimp colour are shown to the other players in an online game, and the round length you choose as host is used for your lobby's rounds.
 
 Technical information from the game engine
-Gronk is made with the Unity engine, which may send Unity anonymous technical information about your device, such as the headset model, operating system version and graphics capabilities, as described in Unity’s Privacy Policy. We do not receive this information in a way that identifies you.
+Gronk is made with the Unity engine. The engine and Unity's online services may send Unity anonymous technical information about your device, such as the headset model, operating system version and graphics capabilities, and about crashes and errors, as described in Unity's Privacy Policy. We do not receive this information in a way that identifies you.
 
 What Gronk does not collect
-Gronk does not collect your name, email address, age, precise location, contacts, photos, camera images, eye-tracking data, payment information or advertising IDs, and it uses no analytics or advertising services.
+Gronk does not collect your real name, email address, age, precise location, contacts, photos, camera images, eye-tracking data, payment information, advertising IDs or Meta account details (such as your Meta username or friends list). It has no text chat, and it uses no analytics or advertising services.
 
-2. How the information is used
+How the information is used
 To sign you in anonymously and connect you to online games.
+
+To show your character, player name and chimp colour to the other players in your lobby.
+
 To send your voice, movements and in-game actions to the other players in your game.
+
+To let players mute and report each other, and to look into reports.
+
 To keep online play working, and to fix connection and technical problems.
+
 We do not use your information for advertising or profiling, and we do not sell or rent it.
 
-3. Who the information is shared with
-Unity Technologies runs Unity Authentication, Unity Multiplayer Services and Relay, and Unity Vivox for us, and processes the information above as our service provider. See Unity’s Privacy Policy.
-Other players in your game see your avatar and hear your voice.
-Meta runs the Meta Horizon Store and your headset. What Meta collects is covered by Meta’s Privacy Policy.
+Who the information is shared with
+Unity Technologies runs Unity Authentication, Unity Multiplayer Services and Relay, Unity Vivox and Unity Cloud Save for us, and processes the information above as our service provider. See Unity's Privacy Policy: https://unity.com/legal/privacy-policy
+
+Other players in your lobby see your character, your player name and your chimp colour and hear your voice, and their games receive your anonymous player ID.
+
+Meta runs the Meta Horizon Store and your headset. What Meta collects is covered by Meta's Privacy Policy: https://www.meta.com/legal/privacy-policy/
+
 Authorities, if the law requires us to share information.
-4. How long information is kept
-Voice: not stored by Gronk.
-Online play connection data: kept by Unity only as long as needed to run the services, as described in Unity’s Privacy Policy.
+
+Muting and reporting players
+Every gamemode lobby has a player board that lists everyone in the lobby by player name, with MUTE and REPORT buttons. The main lobby, where everyone starts, has no player board, so players can't be muted or reported there.
+
+Mute: you stop hearing that player. Muting happens only on your headset and lasts until you unmute them or close the game. The other player is not told.
+
+Report: you stop hearing that player straight away, and a report is saved (see "Player reports" above). The reported player is not told that they were reported or by whom, and other players cannot see reports.
+
+Who reads reports: only we can, through Unity's developer dashboard. We may review them to look into players who behave badly, for example with an offensive player name or abusive voice chat. A report does nothing to the other player by itself, and because voice chat is not recorded, we cannot listen back to what was said.
+
+How long information is kept
+Voice: not recorded or stored by Gronk.
+
+Online play connection data: kept by Unity only as long as needed to run the services, as described in Unity's Privacy Policy.
+
 Anonymous player ID: kept until you ask us to delete it.
+
+Player reports: kept until we delete them. The game keeps only the last 20 reports each player filed.
+
 Settings on your headset: kept until you uninstall the game.
-5. Deleting your data
-On your headset: uninstalling Gronk deletes its settings and its sign-in token. After that, your old anonymous player ID can no longer be linked to your headset.
-On our services: email [joemama120fps@gmail.com] with the subject “Gronk data deletion”. We will delete the data held for you within 30 days and confirm by email. Deletion is always free.
-Because Gronk never learns who you are, we may ask for details that help us find your anonymous player ID (for example, roughly when you last played). If we cannot find any data that belongs to you, or if the law requires us to keep something, we will tell you why.
 
-6. Children
-Gronk contains cartoon violence and gore and is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has used Gronk’s online features, email us and we will delete the related data.
+Deleting your data
+On your headset: uninstalling Gronk deletes its settings, including your player name, and its sign-in token. After that, your old anonymous player ID can no longer be linked to your headset.
 
-7. Your rights
-Depending on where you live (for example, the European Union, the United Kingdom or California), you may have the right to access, correct or delete your personal information, to object to or restrict its use, and to receive a copy of it. To use these rights, email [Joemama120fps@gmail.com]. We will not treat you differently for using them. In the EU and UK, we use your information because it is needed to provide the online game you asked for, and we use your microphone only with your permission. You can also complain 
-to your local data protection authority.
+On our services: email Joemama120fps@gmail.com with the subject "Gronk data deletion". We will delete your anonymous player ID and the data held with it, including reports you filed, within 30 days and confirm by email. Deletion is always free.
 
-8. Security
-We collect only what online play needs and rely on Unity’s services, which protect data with industry-standard security. No way of sending information over the internet is completely secure, but we work to protect yours.
+Reports that other players filed about you are stored with their player IDs, not yours. If you ask, we will also look for those and delete them, unless we need to keep one to deal with a safety problem; if so, we will tell you.
 
-9. Changes to this policy
-If this policy changes, we will update this page and the “Last updated” date above.
+Because Gronk never learns who you are, we may ask for details that help us find your anonymous player ID (for example, the player name you used and roughly when you last played). If we cannot find any data that belongs to you, or if the law requires us to keep something, we will tell you why.
 
-10. Contact
-Questions or requests about this Privacy Policy: [Joemama120fps@gmail.com]
+Children
+Gronk contains cartoon violence and gore and live voice chat with other players, and is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has used Gronk's online features, email us and we will delete the related data.
+
+Your rights
+Depending on where you live (for example, the European Union, the United Kingdom or California), you may have the right to access, correct or delete your personal information, to object to or restrict its use, and to receive a copy of it. To use these rights, email Joemama120fps@gmail.com. We will not treat you differently for using them. In the EU and UK, we use your information because it is needed to provide the online game you asked for, we keep player reports because we have a legitimate interest in keeping online play safe, and we use your microphone only with your permission. You can also complain to your local data protection authority.
+
+Security
+We collect only what online play and player safety need, and rely on Unity's services, which protect data with industry-standard security. No way of sending information over the internet is completely secure, but we work to protect yours.
+
+Changes to this policy
+If this policy changes, we will update this page and the "Last updated" date above.
+
+Contact
+Questions or requests about this Privacy Policy: Joemama120fps@gmail.com
